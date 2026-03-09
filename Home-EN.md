@@ -6,10 +6,10 @@ Terminal browser for Claude Code sessions — 4-panel curses TUI, pure Python st
 
 ```
 ┌─ Projects ──┬─ Sessions ───────┬─ Reader ─────────┬─ Notes ────┐
-│ fb-data   3 │ #1  Mon  My ...   │ ▶ YOU             │ [notes]    │
+│ fb-data   3 │ #1  Mon  My ...   │ ▶ YOU             │  notes     │
 │ github.io 1 │ #2  Fri  Bug ...  │ question here     │            │
 └─────────────┴──────────────────┴──────────────────┴────────────┘
- [?]Help  [/]Find  [#]Tag  [T]Title  [A]Agent  [^E]Settings
+ ?:Help  /:Find  #:Tag  T:Title  A:Agent  ^E:Settings
 ```
 
 ---

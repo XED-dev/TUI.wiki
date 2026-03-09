@@ -5,11 +5,11 @@
 Terminal-Browser für Claude Code Sessions — 4-Panel curses TUI, nur Python stdlib, keine Abhängigkeiten.
 
 ```
-`┌─ Projekte ──┬─ Sessions ───────┬─ Reader ─────────┬─ Notizen ──┐`
-`│ fb-data   3 │ #1  Mo  Mein ...  │ ▶ YOU            │ [Notizen]  │`
-`│ github.io 1 │ #2  Fr  Bug  ...  │ Frage hier        │            │`
-`└────────────┴─────────────────┴──────────────────┴───────────┘`
- [?]Hilfe  [/]Suche  [#]Tag  [T]Titel  [A]Agent  [^E]Einstellungen
+┌─ Projekte ──┬─ Sessions ───────┬─ Reader ─────────┬─ Notizen ──┐
+│ fb-data   3 │ #1  Mo  Mein ...  │ ▶ YOU             │  Notizen   │
+│ github.io 1 │ #2  Fr  Bug  ...  │ Frage hier        │            │
+└─────────────┴──────────────────┴──────────────────┴────────────┘
+ ?:Hilfe  /:Suche  #:Tag  T:Titel  A:Agent  ^E:Einstellungen
 ```
 
 ---

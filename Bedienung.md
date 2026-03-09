@@ -7,17 +7,17 @@
 ```
 ┌─ Projekte ──┬─ Sessions ───────┬─ Reader ─────────┬─ Notizen ──┐
 │             │                  │                  │            │
-│  [1]        │  [2]             │  [3]             │  [4]       │
+│   P         │   S              │   R              │   N        │
 │             │                  │                  │            │
 └─────────────┴──────────────────┴──────────────────┴────────────┘
 ```
 
 | Panel | Inhalt |
 |-------|--------|
-| **[1] Projekte** | Alle Claude Code Projekte aus `~/.claude/projects/` |
-| **[2] Sessions** | Sessions des aktiven Projekts (neueste zuerst) |
-| **[3] Reader** | Volltext der aktiven Session als Markdown |
-| **[4] Notizen** | Eigene Notizen zur aktiven Session |
+| **P — Projekte** | Alle Claude Code Projekte aus `~/.claude/projects/` |
+| **S — Sessions** | Sessions des aktiven Projekts (neueste zuerst) |
+| **R — Reader** | Volltext der aktiven Session als Markdown |
+| **N — Notizen** | Eigene Notizen zur aktiven Session |
 
 ---
 

@@ -6,10 +6,10 @@
 
 | Panel | Content |
 |-------|---------|
-| **[1] Projects** | All Claude Code projects from `~/.claude/projects/` |
-| **[2] Sessions** | Sessions of the active project (newest first) |
-| **[3] Reader** | Full text of the active session rendered as Markdown |
-| **[4] Notes** | Your own notes for the active session |
+| **P — Projects** | All Claude Code projects from `~/.claude/projects/` |
+| **S — Sessions** | Sessions of the active project (newest first) |
+| **R — Reader** | Full text of the active session rendered as Markdown |
+| **N — Notes** | Your own notes for the active session |
 
 ## Navigation
 
