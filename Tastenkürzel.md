@@ -39,6 +39,8 @@ Kompakte Übersicht aller Tastenkürzel. Details: [[Bedienung]]
 
 ## System
 
+![Hilfe-Overlay — 5 Sprachen](https://raw.githubusercontent.com/XED-dev/TUI/main/docs/images/help.png)
+
 | Taste | Aktion |
 |-------|--------|
 | `?` / `H` | Hilfe-Overlay |

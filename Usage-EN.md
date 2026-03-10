@@ -4,10 +4,7 @@
 
 ## The 4 panels
 
-<!--
-  Screenshot placeholder:
-  ![4-Panel layout](https://raw.githubusercontent.com/XED-dev/TUI/main/docs/images/panels-4.png)
--->
+![XED /TUI — 4-Panel Layout](https://raw.githubusercontent.com/XED-dev/TUI/main/docs/images/hero.png)
 
 <table>
 <tr>

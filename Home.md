@@ -4,10 +4,7 @@
 
 **Claude Code Sessions durchsuchen, lesen und fortsetzen — direkt im Terminal.**
 
-<!--
-  Screenshot-Platzhalter — nach Aufnahme einfügen:
-  ![XED /TUI](https://raw.githubusercontent.com/XED-dev/TUI/main/docs/images/hero.png)
--->
+![XED /TUI — 4-Panel Session Browser](https://raw.githubusercontent.com/XED-dev/TUI/main/docs/images/hero.png)
 
 ---
 

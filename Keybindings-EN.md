@@ -39,6 +39,8 @@ Quick reference. Details: [[Usage-EN]]
 
 ## System
 
+![Help overlay — 5 languages](https://raw.githubusercontent.com/XED-dev/TUI/main/docs/images/help.png)
+
 | Key | Action |
 |-----|--------|
 | `?` / `H` | Help overlay |

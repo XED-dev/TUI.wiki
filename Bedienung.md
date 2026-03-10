@@ -4,10 +4,7 @@
 
 ## Die 4 Panels
 
-<!--
-  Screenshot-Platzhalter:
-  ![4-Panel-Layout](https://raw.githubusercontent.com/XED-dev/TUI/main/docs/images/panels-4.png)
--->
+![XED /TUI — 4-Panel-Layout](https://raw.githubusercontent.com/XED-dev/TUI/main/docs/images/hero.png)
 
 <table>
 <tr>
@@ -100,10 +97,7 @@
 
 ## Hilfe-Overlay
 
-<!--
-  Screenshot-Platzhalter:
-  ![Hilfe-Overlay](https://raw.githubusercontent.com/XED-dev/TUI/main/docs/images/help-overlay.png)
--->
+![Hilfe-Overlay — 5 Sprachen](https://raw.githubusercontent.com/XED-dev/TUI/main/docs/images/help.png)
 
 Das integrierte Hilfe-Overlay (`?`) ist in 5 Sprachen verfügbar:
 

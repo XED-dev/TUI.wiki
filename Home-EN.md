@@ -4,10 +4,7 @@
 
 **Browse, search and resume your Claude Code sessions — right in the terminal.**
 
-<!--
-  Screenshot placeholder — add after taking terminal screenshots:
-  ![XED /TUI](https://raw.githubusercontent.com/XED-dev/TUI/main/docs/images/hero.png)
--->
+![XED /TUI — 4-Panel Session Browser](https://raw.githubusercontent.com/XED-dev/TUI/main/docs/images/hero.png)
 
 ---
 
