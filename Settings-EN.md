@@ -4,6 +4,15 @@
 
 `Ctrl+E` opens the settings overlay inside the TUI.
 
+┌─ Settings ─────────────────────────────────────────┐
+│
+│  [E] Editor   ←  auto               →
+│
+│  [O] App      ←  auto               →
+│
+│  ↑↓ change · ←→ Preset · Enter=Pfad · q Ok
+└───────────────────────────────────────────────────┘
+
 ## Editor (`e` key)
 
 Which editor opens when you press `e` (edit notes).
