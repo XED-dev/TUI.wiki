@@ -4,20 +4,32 @@
 
 ## Die 4 Panels
 
-```
-┌─ Projekte ──┬─ Sessions ───────┬─ Reader ─────────┬─ Notizen ──┐
-│             │                  │                  │            │
-│   P         │   S              │   R              │   N        │
-│             │                  │                  │            │
-└─────────────┴──────────────────┴──────────────────┴────────────┘
-```
+<!--
+  Screenshot-Platzhalter:
+  ![4-Panel-Layout](https://raw.githubusercontent.com/XED-dev/TUI/main/docs/images/panels-4.png)
+-->
+
+<table>
+<tr>
+<th width="18%">Projekte</th>
+<th width="28%">Sessions</th>
+<th width="36%">Reader</th>
+<th width="18%">Notizen</th>
+</tr>
+<tr>
+<td>fb-data 3<br>github 1</td>
+<td>#1 Mo Mein&nbsp;...<br>#2 Fr Bug&nbsp;...</td>
+<td>▶ YOU<br>Frage hier</td>
+<td><em>Eigene Notizen</em></td>
+</tr>
+</table>
 
 | Panel | Inhalt |
 |-------|--------|
-| **P — Projekte** | Alle Claude Code Projekte aus `~/.claude/projects/` |
-| **S — Sessions** | Sessions des aktiven Projekts (neueste zuerst) |
-| **R — Reader** | Volltext der aktiven Session als Markdown |
-| **N — Notizen** | Eigene Notizen zur aktiven Session |
+| **Projekte** | Alle Claude Code Projekte aus `~/.claude/projects/` |
+| **Sessions** | Sessions des aktiven Projekts (neueste zuerst) |
+| **Reader** | Volltext der aktiven Session als Markdown |
+| **Notizen** | Eigene Notizen zur aktiven Session |
 
 ---
 
@@ -42,6 +54,11 @@
 
 ## Session-Aktionen
 
+<!--
+  Screenshot-Platzhalter:
+  ![Resume-Funktion](https://raw.githubusercontent.com/XED-dev/TUI/main/docs/images/resume-agent.png)
+-->
+
 | Taste | Aktion |
 |-------|--------|
 | `Enter` | Session im Reader öffnen |
@@ -57,6 +74,11 @@
 
 ## Suche
 
+<!--
+  Screenshot-Platzhalter:
+  ![Such-Modus](https://raw.githubusercontent.com/XED-dev/TUI/main/docs/images/search-filter.png)
+-->
+
 | Taste | Aktion |
 |-------|--------|
 | `/` | Suche starten (Live-Filter über alle Sessions) |
@@ -70,7 +92,7 @@
 | Taste | Aktion |
 |-------|--------|
 | `?` oder `H` | Hilfe-Overlay (DE / EN / FR / JA / ES) |
-| `Ctrl+E` | [[Einstellungen]]-Overlay (Editor, Standard-App) |
+| `Ctrl+E` | [Einstellungen](Einstellungen)-Overlay (Editor, Standard-App) |
 | `Ctrl+R` | Hot-Reload (Stand bleibt erhalten) |
 | `q` oder `Q` | Beenden |
 
@@ -78,12 +100,15 @@
 
 ## Hilfe-Overlay
 
+<!--
+  Screenshot-Platzhalter:
+  ![Hilfe-Overlay](https://raw.githubusercontent.com/XED-dev/TUI/main/docs/images/help-overlay.png)
+-->
+
 Das integrierte Hilfe-Overlay (`?`) ist in 5 Sprachen verfügbar:
 
 - `←` `→` oder `1`–`5` — Sprache wechseln (DE / EN / FR / JA / ES)
 - `q` oder `Esc` — schließen
-
-Die gewählte Sprache wird in `continue.json` gespeichert.
 
 ---
 
@@ -98,4 +123,4 @@ Tags werden in `~/.local/share/xed-tui/memory/tags.json` gespeichert.
 
 ---
 
-← [[Installation]] · → [[Tastenkürzel]]
+← [Home](Home) · → [Tastenkürzel](Tastenkürzel)

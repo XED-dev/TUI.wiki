@@ -4,12 +4,32 @@
 
 ## The 4 panels
 
+<!--
+  Screenshot placeholder:
+  ![4-Panel layout](https://raw.githubusercontent.com/XED-dev/TUI/main/docs/images/panels-4.png)
+-->
+
+<table>
+<tr>
+<th width="18%">Projects</th>
+<th width="28%">Sessions</th>
+<th width="36%">Reader</th>
+<th width="18%">Notes</th>
+</tr>
+<tr>
+<td>fb-data 3<br>github 1</td>
+<td>#1 Mon My&nbsp;...<br>#2 Fri Bug&nbsp;...</td>
+<td>▶ YOU<br>question here</td>
+<td><em>Your notes</em></td>
+</tr>
+</table>
+
 | Panel | Content |
 |-------|---------|
-| **P — Projects** | All Claude Code projects from `~/.claude/projects/` |
-| **S — Sessions** | Sessions of the active project (newest first) |
-| **R — Reader** | Full text of the active session rendered as Markdown |
-| **N — Notes** | Your own notes for the active session |
+| **Projects** | All Claude Code projects from `~/.claude/projects/` |
+| **Sessions** | Sessions of the active project (newest first) |
+| **Reader** | Full text of the active session rendered as Markdown |
+| **Notes** | Your own notes for the active session |
 
 ## Navigation
 

@@ -25,7 +25,7 @@ curl -fsSL https://claude.ai/install.sh | bash
 winget install Anthropic.ClaudeCode
 ```
 
-Dann Claude Code einmal starten:
+Dann Claude Code einmal starten, damit das Session-Verzeichnis angelegt wird:
 ```bash
 claude
 ```
@@ -45,13 +45,14 @@ Installiert `xed-tui` nach `~/.local/bin/` — direkt neben `claude`.
 
 **Alternative Methoden:**
 ```bash
-pipx install xed-tui       # wenn du pipx verwendest
-uv tool install xed-tui    # wenn du uv verwendest
-brew install xed-dev/xed/xed-tui  # macOS / Linux (Homebrew)
-pip install --user xed-tui # einfaches pip
+pipx install xed-tui                    # wenn du pipx verwendest
+uv tool install xed-tui                 # wenn du uv verwendest
+brew install xed-dev/xed/xed-tui        # macOS / Linux (Homebrew)
+pip install --user xed-tui             # einfaches pip
 ```
 
-**Windows-User:** Den Install-Befehl innerhalb von WSL oder Git Bash ausführen.
+**Windows-User:** Den Install-Befehl innerhalb von WSL oder Git Bash ausführen —
+demselben Terminal, in dem Claude Code läuft.
 
 ---
 
@@ -87,6 +88,58 @@ und Hot-Reload (`Ctrl+R`) gespeichert.
 
 ---
 
+## Troubleshooting
+
+**`xed-tui: command not found` nach Installation**
+
+`~/.local/bin/` ist nicht im PATH. Fix:
+```bash
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
+source ~/.bashrc
+```
+Oder für zsh:
+```bash
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc
+source ~/.zshrc
+```
+
+---
+
+**Leere Panels beim Start**
+
+Claude Code wurde noch nie gestartet. Lösung:
+```bash
+claude          # Claude Code einmal starten
+# dann Ctrl+C beenden
+xed-tui         # jetzt ist die erste Session sichtbar
+```
+
+---
+
+**`ModuleNotFoundError: No module named '_curses'`**
+
+Auf manchen minimalen Linux-Installationen (z.B. Docker) fehlt die curses-Bibliothek.
+```bash
+apt-get install libncurses5-dev    # Debian/Ubuntu
+yum install ncurses-devel          # CentOS/RHEL
+```
+
+---
+
+**Python-Version zu alt**
+
+```bash
+python3 --version    # muss 3.11+ sein
+```
+
+Auf Ubuntu 22.04 oder älter:
+```bash
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt install python3.11
+```
+
+---
+
 ## Deinstallation
 
 ```bash
@@ -99,4 +152,4 @@ Konfiguration liegt in `~/.local/share/xed-tui/continue.json` — kann manuell g
 
 ---
 
-← [[Home]] · → [[Bedienung]]
+← [Home](Home) · → [Bedienung](Bedienung)
