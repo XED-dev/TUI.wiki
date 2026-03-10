@@ -12,6 +12,14 @@
 `│`
 `│  ↑↓ change · ←→ Preset · Enter=Pfad · q Ok`
 `└───────────────────────────────────────────────────┘`
+┌─ Einstellungen ────────────────────────────────────┐
+│
+│  [E] Editor   ←  auto               →
+│
+│  [O] App      ←  auto               →
+│
+│  ↑↓ wechseln · ←→ Preset · Enter=Pfad · q Ok
+└───────────────────────────────────────────────────┘
 
 ## Editor (`e` key)
 
