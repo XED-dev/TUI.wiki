@@ -4,6 +4,17 @@
 
 `Ctrl+E` opens the settings overlay inside the TUI.
 
+```
+┌─ Einstellungen ────────────────────────────────────┐
+│
+│  [E] Editor   ←  auto               →
+│
+│  [O] App      ←  auto               →
+│
+│  ↑↓ wechseln · ←→ Preset · Enter=Pfad · q Ok
+└───────────────────────────────────────────────────┘
+```
+
 `┌─ Settings ─────────────────────────────────────────┐`
 `│`
 `│  [E] Editor   ←  auto               →`
