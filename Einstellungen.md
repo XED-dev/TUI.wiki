@@ -6,13 +6,13 @@
 
 ```
 ┌─ Einstellungen ────────────────────────────────────┐
-│                                                    │
-│  [E] Editor   ←  auto               →             │
-│                                                    │
-│  [O] App      ←  auto               →             │
-│                                                    │
-│  ↑↓ wechseln · ←→ Preset · Enter=Pfad · q Ok     │
-└────────────────────────────────────────────────────┘
+│
+│  [E] Editor   ←  auto               →
+│
+│  [O] App      ←  auto               →
+│
+│  ↑↓ wechseln · ←→ Preset · Enter=Pfad · q Ok
+└───────────────────────────────────────────────────┘
 ```
 
 ## Editor (`[E]`-Taste)
